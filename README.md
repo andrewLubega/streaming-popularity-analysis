@@ -1,6 +1,6 @@
 # Streaming Popularity Analysis
 
-**Status:** In progress
+
 
 ## Question
 
@@ -8,15 +8,17 @@ Which track traits go with higher popularity on Spotify, and does the answer cha
 
 ## Findings
 
-_To be added when the analysis is complete._
+**Genre goes with popularity more than any audio trait.**
 
-- Strongest link to popularity:
-- Weakest link to popularity:
-- Main caveat:
+- **Genre explains about 38% of the variation in popularity,** compared with about 4% for instrumentalness, the strongest trait overall.
+- **The same trait can go either way.** Louder tracks tend to be more popular in k-pop (0.55) but less popular in Iranian music (-0.47), even though loudness looks weak overall (0.08).
+- **Zero scores change the rankings.** Soul averages 23.1 with zero-popularity tracks and 50.7 without them. Pop-film and k-pop rank highest either way.
 
 ## Dashboard
 
-_Tableau Public link and screenshot to be added._
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/mukisa.lubega/viz/WhatGoesWithPopularityonSpotify/SpotifyPopularity)
+
+![Spotify popularity dashboard](images/dashboard.png)
 
 ## Data
 
@@ -33,7 +35,10 @@ The Spotify Tracks Dataset by Maharshi Pandya, available on [Kaggle](https://www
 
 ## Limitations
 
-_To be added._
+- The data has roughly 1,000 tracks per genre, so results describe this sample, not all of Spotify.
+- Popularity is based mostly on plays and how recent they are, so it favors current tracks.
+- These are links, not causes.
+- I kept 6,479 tracks with a score of 0 but reported genre averages both with and without them, since they cluster in a few genres.
 
 ## How to run
 
