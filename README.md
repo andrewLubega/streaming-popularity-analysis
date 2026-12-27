@@ -20,10 +20,6 @@ Which track traits go with higher popularity on Spotify, and does the answer cha
 
 ![Spotify popularity dashboard](images/dashboard.png)
 
-## Dashboard
-
-_Tableau Public link and screenshot to be added._
-
 ## Data
 
 The Spotify Tracks Dataset by Maharshi Pandya, available on [Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset). It has about 114,000 rows covering genre, length, audio features and a 0 to 100 popularity score. The raw file is not stored in this repo.
